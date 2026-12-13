@@ -2,13 +2,13 @@ import React from "react";
 import NavLink from "./NavLink";
 import { motion } from "framer-motion";
 
-export const MenuOverlay = ({ links }) => {
+export const MenuOverlay = ({ links, onNavigate }) => {
   return (
     <motion.div
       initial={{ opacity: 0, y: -20 }}
       animate={{ opacity: 1, y: 0 }}
       exit={{ opacity: 0, y: -20 }}
-      className="fixed inset-0 z-40 bg-[#050505]/95 backdrop-blur-xl md:hidden flex items-center justify-center"
+      className="fixed inset-0 z-40 bg-[#050505]/95 backdrop-blur-xl lg:hidden flex items-center justify-center"
     >
       <ul className="flex flex-col items-center gap-8 px-4">
         {links.map((link, index) => (
@@ -22,7 +22,7 @@ export const MenuOverlay = ({ links }) => {
               ease: "easeOut",
             }}
           >
-            <div className="text-2xl font-bold tracking-widest uppercase">
+            <div className="text-2xl font-bold tracking-widest uppercase" onClick={onNavigate}>
               <NavLink href={link.href} title={link.title} />
             </div>
           </motion.li>

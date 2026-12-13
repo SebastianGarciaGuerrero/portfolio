@@ -1,9 +1,11 @@
-import HeroSection from "./components/HeroSection";
-import Navbar from "./components/Navbar";
-import AboutSection from "./components/AboutSection";
-import ProjectSection from "./components/ProjectSection";
-import EmailSection from "./components/EmailSection";
-import Footer from "./components/Footer";
+import Navbar from "./components/layout/Navbar";
+import Footer from "./components/layout/Footer";
+import HeroSection from "./components/sections/HeroSection";
+import AboutSection from "./components/sections/AboutSection";
+import AISection from "./components/sections/AISection";
+import ExperienceSection from "./components/sections/ExperienceSection";
+import ProjectSection from "./components/sections/ProjectSection";
+import ContactSection from "./components/sections/ContactSection";
 
 export default function Home() {
   return (
@@ -18,12 +20,11 @@ export default function Home() {
       <Navbar />
       <div className="w-full max-w-7xl mx-auto px-6 md:px-12 py-4 mt-24 space-y-24">
         <HeroSection />
-
         <AboutSection />
-
+        <AISection />
+        <ExperienceSection />
         <ProjectSection />
-
-        <EmailSection />
+        <ContactSection />
       </div>
 
       <Footer />

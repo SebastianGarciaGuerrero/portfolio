@@ -5,12 +5,7 @@ import NavLink from "./NavLink";
 import { RxHamburgerMenu } from "react-icons/rx";
 import { HiXMark } from "react-icons/hi2";
 import { MenuOverlay } from "./MenuOverlay";
-
-const navLinks = [
-  { href: "#sobremi", title: "Sobre mí" },
-  { href: "#proyectos", title: "Proyectos" },
-  { href: "#contacto", title: "Contacto" },
-];
+import { NAV_LINKS as navLinks } from "@/app/data/site";
 
 const Navbar = () => {
   const [navbarOpen, setNavbarOpen] = useState(false);
@@ -45,9 +40,10 @@ const Navbar = () => {
         </Link>
 
         {/* BOTÓN MOBILE */}
-        <div className="mobile-menu block md:hidden">
+        <div className="mobile-menu block lg:hidden">
           <button
             onClick={() => setNavbarOpen(!navbarOpen)}
+            aria-label={navbarOpen ? "Cerrar menú" : "Abrir menú"}
             className="flex items-center p-2 text-gray-400 hover:text-white transition-colors"
           >
             {navbarOpen ? (
@@ -59,8 +55,8 @@ const Navbar = () => {
         </div>
 
         {/* MENU DESKTOP */}
-        <div className="menu hidden md:block md:w-auto" id="navbar">
-          <ul className="flex items-center gap-4 lg:gap-8">
+        <div className="menu hidden lg:block lg:w-auto" id="navbar">
+          <ul className="flex items-center gap-4 lg:gap-7">
             {navLinks.map((link, index) => (
               <li key={index}>
                 <NavLink
@@ -85,8 +81,8 @@ const Navbar = () => {
 
       {/* OVERLAY MOBILE */}
       {navbarOpen && (
-        <div className="md:hidden animate-in fade-in slide-in-from-top duration-300">
-          <MenuOverlay links={navLinks} />
+        <div className="lg:hidden animate-in fade-in slide-in-from-top duration-300">
+          <MenuOverlay links={navLinks} onNavigate={() => setNavbarOpen(false)} />
         </div>
       )}
     </nav>

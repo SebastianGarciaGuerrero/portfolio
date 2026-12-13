@@ -5,8 +5,9 @@ import { FiSend, FiMail, FiMapPin } from "react-icons/fi";
 import Link from "next/link";
 import emailjs from "@emailjs/browser";
 import toast, { Toaster } from "react-hot-toast";
+import { SITE } from "@/app/data/site";
 
-const EmailSection = () => {
+const ContactSection = () => {
   const [formData, setFormData] = useState({
     name: "",
     email: "",
@@ -61,7 +62,7 @@ const EmailSection = () => {
   };
 
   return (
-    <section className="relative py-24 px-6" id="contacto">
+    <section className="relative py-24 px-6 scroll-mt-24" id="contacto">
       {/* Fondo decorativo sutil */}
       <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[500px] h-[500px] bg-primary-dark/10 rounded-full blur-[120px] pointer-events-none"></div>
 
@@ -75,8 +76,8 @@ const EmailSection = () => {
             </span>
           </h2>
           <p className="text-gray-400 text-lg mb-8 leading-relaxed max-w-md">
-            Busco proyectos de vanguardia— desde arquitectura hasta el detalle final.
-            Me motiva colaborar en{" "}
+            Estoy abierto a oportunidades como desarrollador de software o en
+            integración de IA, presencial, híbrido o remoto. Me motiva colaborar en{" "}
             <span className="text-green-400">
               proyectos que resuelvan problemas reales
             </span>
@@ -94,26 +95,26 @@ const EmailSection = () => {
               <div className="p-3 bg-white/5 rounded-lg border border-white/10 group-hover:border-primary/50">
                 <FiMail className="text-primary" />
               </div>
-              <span>seba.garcia.g@gmail.com</span>
+              <a href={`mailto:${SITE.email}`}>{SITE.email}</a>
             </div>
             <div className="flex items-center gap-4 group text-gray-400 hover:text-white transition-colors">
               <div className="p-3 bg-white/5 rounded-lg border border-white/10 group-hover:border-primary/50">
                 <FiMapPin className="text-primary" />
               </div>
-              <span>Valparaíso, Chile</span>
+              <span>{SITE.location}</span>
             </div>
           </div>
 
           <div className="flex gap-4">
             <Link
-              href="https://github.com/SebastianGarciaGuerrero"
+              href={SITE.github}
               className="text-gray-400 hover:text-white transition-all transform hover:scale-110"
               target="_blank"
             >
               <FaGithub size={32} />
             </Link>
             <Link
-              href="https://www.linkedin.com/in/sebastiangarciaguerrero/"
+              href={SITE.linkedin}
               className="text-gray-400 hover:text-white transition-all transform hover:scale-110"
               target="_blank"
             >
@@ -233,4 +234,4 @@ const EmailSection = () => {
   );
 };
 
-export default EmailSection;
+export default ContactSection;

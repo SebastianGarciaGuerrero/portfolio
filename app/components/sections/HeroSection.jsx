@@ -4,6 +4,7 @@ import Image from "next/image";
 import { TypeAnimation } from "react-type-animation";
 import { motion } from "framer-motion";
 import { FiDownload, FiSend } from "react-icons/fi";
+import { SITE } from "@/app/data/site";
 
 const HeroSection = () => {
   return (
@@ -31,11 +32,11 @@ const HeroSection = () => {
                 sequence={[
                   "Sebastián García",
                   1500,
-                  "Desarrollador Frontend",
+                  "Desarrollador de Software",
                   1200,
-                  "Especialista en React",
+                  "Agentes de IA",
                   1200,
-                  "Analista de Datos",
+                  "Automatización",
                   1200,
                 ]}
                 wrapper="span"
@@ -46,16 +47,19 @@ const HeroSection = () => {
             </div>
           </h1>
 
+          <p className="inline-flex items-center gap-2 mb-5 px-3 py-1 rounded-full border border-primary/30 bg-primary/10 text-xs font-bold uppercase tracking-widest text-green-400">
+            <span className="h-1.5 w-1.5 rounded-full bg-green-400 animate-pulse" />
+            Técnico Superior en Informática · Titulado
+          </p>
+
           <p className="text-gray-400 text-base sm:text-lg mb-8 lg:text-xl max-w-2xl leading-relaxed">
-            Especializado en crear interfaces dinámicas con{" "}
-            <span className="text-green-400 font-mono">React</span> y gestionar
-            datos con <span className="text-green-400 font-mono">SQL</span>.
-            Aunque mi foco es el Frontend, integro lógica de Backend y
-            actualmente exploro el potencial de la{" "}
-            <span className="text-green-400 font-mono">
-              Inteligencia Artificial
-            </span>{" "}
-            para construir la próxima generación de software.
+            Construyo software de punta a punta con{" "}
+            <span className="text-green-400 font-mono">Python</span>,{" "}
+            <span className="text-green-400 font-mono">FastAPI</span> y{" "}
+            <span className="text-green-400 font-mono">React</span>, e integro{" "}
+            <span className="text-green-400 font-mono">agentes de IA</span>{" "}
+            (Claude, OpenAI) para automatizar procesos reales. Mi plataforma de
+            cobranza ya está en producción.
           </p>
 
           <div className="flex flex-col sm:flex-row gap-4 items-center lg:justify-start justify-center">
@@ -72,7 +76,7 @@ const HeroSection = () => {
             </button>
 
             <a
-              href="https://drive.google.com/file/d/1lSzEhKtGNhUTzHZuWRHfHmIP_-8lVwgs/view?usp=sharing"
+              href={SITE.cvUrl}
               target="_blank"
               rel="noopener noreferrer"
               className="w-full sm:w-fit"
@@ -98,7 +102,7 @@ const HeroSection = () => {
           <div className="relative w-64 h-64 sm:w-80 sm:h-80 lg:w-[400px] lg:h-[400px] xl:w-[450px] xl:h-[450px]">
             <div className="absolute inset-0 bg-gradient-to-tr from-primary-dark/20 to-transparent rounded-full border border-white/5" />
             <Image
-              src="/image/zeva.png"
+              src="/image/profile/avatar-3d.png"
               alt="Sebastián García 3D"
               className="absolute top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2 drop-shadow-[0_20px_50px_rgba(0,0,0,0.5)]"
               width={450}
