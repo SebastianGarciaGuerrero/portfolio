@@ -16,7 +16,7 @@ const Footer = () => {
               <span>garcia<span className="text-primary">.</span>dev</span>
             </div>
             <p className="text-sm leading-relaxed text-gray-500">
-              Técnico Superior en Informática y desarrollador full stack.
+              Técnico Superior en Informática y desarrollador de software.
               Software real, automatización y agentes de IA.
             </p>
           </div>

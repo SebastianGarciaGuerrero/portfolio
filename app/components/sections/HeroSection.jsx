@@ -32,7 +32,7 @@ const HeroSection = () => {
                 sequence={[
                   "Sebastián García",
                   1500,
-                  "Desarrollador Full Stack",
+                  "Desarrollador de Software",
                   1200,
                   "Agentes de IA",
                   1200,

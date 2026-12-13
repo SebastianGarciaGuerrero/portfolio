@@ -76,7 +76,7 @@ const ContactSection = () => {
             </span>
           </h2>
           <p className="text-gray-400 text-lg mb-8 leading-relaxed max-w-md">
-            Estoy abierto a oportunidades como desarrollador full stack o en
+            Estoy abierto a oportunidades como desarrollador de software o en
             integración de IA, presencial, híbrido o remoto. Me motiva colaborar en{" "}
             <span className="text-green-400">
               proyectos que resuelvan problemas reales

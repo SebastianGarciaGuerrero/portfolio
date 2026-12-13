@@ -5,7 +5,7 @@ export const AI_HIGHLIGHTS = [
     icon: "agent",
     title: "Agente revisor de pagarés",
     description:
-      "Agente con las APIs de OpenAI y Claude que lee pagarés y detecta errores antes de que el documento llegue a juicio.",
+      "Piloto de un agente con las APIs de OpenAI y Claude que revisa pagarés y detecta errores: cada revisión bajó de 20 a 40 minutos a unos 4.",
     tags: ["Claude API", "OpenAI API", "Python"],
   },
   {
@@ -31,10 +31,10 @@ export const AI_HIGHLIGHTS = [
   },
   {
     icon: "users",
-    title: "Capacitación en IA al equipo",
+    title: "Taller de IA para el equipo",
     description:
-      "Capacito a mis compañeros de trabajo en el uso de IA generativa para redactar, revisar y automatizar tareas diarias y aumentar su productividad.",
-    tags: ["Capacitación", "Prompting", "Productividad"],
+      "Realicé un taller práctico de IA generativa para compañeros del área: cómo usarla para redactar, revisar y automatizar tareas diarias.",
+    tags: ["Taller", "Prompting", "Productividad"],
   },
   {
     icon: "cpu",

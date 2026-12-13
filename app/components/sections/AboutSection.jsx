@@ -114,7 +114,8 @@ const AboutSection = () => {
               <strong className="text-primary font-medium">
                 Técnico de Nivel Superior en Informática
               </strong>{" "}
-              (IACC) y desarrollador full stack. Mi objetivo es tomar procesos que
+              (IACC) y desarrollador de software. Diseño sistemas pensando en
+              escalabilidad, seguridad e impacto en el negocio: tomo procesos que
               hoy viven en planillas o pasos manuales y convertirlos en sistemas
               que la gente realmente usa.
             </p>
@@ -122,8 +123,7 @@ const AboutSection = () => {
               En Hadad &amp; Asociados construí la plataforma de cobranza que hoy
               está en producción, desarrollo{" "}
               <strong className="text-primary font-medium">agentes de IA</strong>{" "}
-              y capacito a mis compañeros en el uso de inteligencia artificial
-              para trabajar mejor. Bilingüe español-inglés (C2).
+              y promuevo el uso de inteligencia artificial en el equipo. Bilingüe español-inglés (C2).
             </p>
           </div>
 

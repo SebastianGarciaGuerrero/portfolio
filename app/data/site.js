@@ -3,7 +3,7 @@
 
 export const SITE = {
   name: "Sebastián García",
-  role: "Técnico Superior en Informática · Desarrollador Full Stack & IA",
+  role: "Técnico Superior en Informática · Desarrollador de Software & IA",
   location: "Valparaíso, Chile",
   email: "seba.garcia.g@gmail.com",
   cvUrl:

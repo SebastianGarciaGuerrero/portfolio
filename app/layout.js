@@ -9,14 +9,14 @@ const siteUrl =
 export const metadata = {
   metadataBase: new URL(siteUrl),
   title: {
-    default: "Sebastián García — Desarrollador Full Stack & IA",
+    default: "Sebastián García — Desarrollador de Software & IA",
     template: "%s | Sebastián García",
   },
   description:
-    "Portfolio de Sebastián García, Técnico Superior en Informática y desarrollador full stack (Python, FastAPI, React). Agentes de IA, automatización de procesos y software en producción. Valparaíso, Chile.",
+    "Portfolio de Sebastián García, Técnico Superior en Informática y desarrollador de software (Python, FastAPI, React). Agentes de IA, automatización de procesos y software en producción. Valparaíso, Chile.",
   keywords: [
     "Sebastián García",
-    "Desarrollador Full Stack",
+    "Desarrollador de Software",
     "Agentes de IA",
     "Claude API",
     "Python",
@@ -41,23 +41,23 @@ export const metadata = {
     locale: "es_CL",
     url: siteUrl,
     siteName: "Sebastián García — Portfolio",
-    title: "Sebastián García — Desarrollador Full Stack & IA",
+    title: "Sebastián García — Desarrollador de Software & IA",
     description:
-      "Software full stack con Python y React, agentes de IA y automatización de procesos. Mira mis proyectos y hablemos.",
+      "Software con Python y React, agentes de IA y automatización de procesos. Mira mis proyectos y hablemos.",
     images: [
       {
         url: "/image/profile/avatar-3d.png",
         width: 450,
         height: 450,
-        alt: "Sebastián García — Desarrollador Full Stack & IA",
+        alt: "Sebastián García — Desarrollador de Software & IA",
       },
     ],
   },
   twitter: {
     card: "summary_large_image",
-    title: "Sebastián García — Desarrollador Full Stack & IA",
+    title: "Sebastián García — Desarrollador de Software & IA",
     description:
-      "Software full stack con Python y React, agentes de IA y automatización de procesos.",
+      "Software con Python y React, agentes de IA y automatización de procesos.",
     images: ["/image/profile/avatar-3d.png"],
   },
   robots: {

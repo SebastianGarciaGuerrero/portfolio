@@ -10,8 +10,8 @@ export const EXPERIENCE = [
     points: [
       "Desarrollé y llevé a producción la plataforma de gestión de cobranza que hoy usa el estudio; sigo mejorándola con nuevas funciones.",
       "Automaticé procesos de cobranza: acuerdos de pago de 30 a 4 min, correos masivos de 3 h a 3 min, SMS de 2 h a 6 min.",
-      "Creé agentes de IA (OpenAI y Claude) para revisar pagarés y priorizar correos según intención de pago.",
-      "Capacito a mis compañeros en el uso de IA para aumentar la productividad del equipo.",
+      "Probé en piloto un agente de IA (OpenAI y Claude) que revisa pagarés en ~4 min en vez de 20 a 40, y un modelo de scoring para enfocar la gestión en deudores con posibilidad real de pago.",
+      "Realicé un taller de IA generativa para compañeros del área.",
       "Implementé Google Workspace, DNS en Cloudflare y SPF/DKIM/DMARC; doy soporte TI a la oficina.",
     ],
   },
