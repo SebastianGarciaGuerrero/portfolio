@@ -1,5 +1,6 @@
 import React from 'react';
-import { Github, Linkedin, Mail, ExternalLink, Terminal, Code2 } from 'lucide-react';
+import { Github, Linkedin, ExternalLink, Code2 } from 'lucide-react';
+import { SITE } from '@/app/data/site';
 
 const Footer = () => {
   const currentYear = new Date().getFullYear();
@@ -15,8 +16,8 @@ const Footer = () => {
               <span>garcia<span className="text-primary">.</span>dev</span>
             </div>
             <p className="text-sm leading-relaxed text-gray-500">
-              Desarrollador Frontend enfocado en interfaces minimalistas,
-              animaciones fluidas y código limpio.
+              Técnico Superior en Informática y desarrollador full stack.
+              Software real, automatización y agentes de IA.
             </p>
           </div>
 
@@ -25,10 +26,11 @@ const Footer = () => {
             <h3 className="text-white font-semibold mb-6 text-sm uppercase tracking-[0.2em]">Navegación</h3>
             <ul className="space-y-4 text-sm">
               <li><a href="#proyectos" className="hover:text-white transition-colors tracking-wide">Proyectos Seleccionados</a></li>
-              <li><a href="#sobremi" className="hover:text-white transition-colors tracking-wide">Mi Trayectoria</a></li>
+              <li><a href="#ia" className="hover:text-white transition-colors tracking-wide">IA &amp; Agentes</a></li>
+              <li><a href="#experiencia" className="hover:text-white transition-colors tracking-wide">Experiencia</a></li>
               <li><a href="#contacto" className="hover:text-white transition-colors tracking-wide">Contacto</a></li>
               <li>
-                <a href="https://drive.google.com/file/d/1lSzEhKtGNhUTzHZuWRHfHmIP_-8lVwgs/view" target="_blank" rel="noopener noreferrer" className="flex items-center gap-2 hover:text-white transition-colors tracking-wide">
+                <a href={SITE.cvUrl} target="_blank" rel="noopener noreferrer" className="flex items-center gap-2 hover:text-white transition-colors tracking-wide">
                   Descargar CV <ExternalLink size={14} />
                 </a>
               </li>
@@ -39,7 +41,7 @@ const Footer = () => {
           <div>
             <h3 className="text-white font-semibold mb-6 text-sm uppercase tracking-[0.2em]">Tecnologías</h3>
             <div className="flex flex-wrap gap-2">
-              {['React', 'Next.js', 'TypeScript', 'Tailwind', 'Node'].map((tech) => (
+              {['Python', 'FastAPI', 'React', 'TypeScript', 'PostgreSQL', 'Claude API', 'Docker'].map((tech) => (
                 <span key={tech} className="px-3 py-1 bg-white/5 border border-white/10 rounded-full text-[12px] text-gray-400">
                   {tech}
                 </span>
@@ -51,10 +53,10 @@ const Footer = () => {
           <div>
             <h3 className="text-white font-semibold mb-6 text-sm uppercase tracking-[0.2em]">Social</h3>
             <div className="flex gap-4 mb-6">
-              <a href="https://github.com/SebastianGarciaGuerrero" target="_blank" rel="noopener noreferrer" aria-label="GitHub" className="w-10 h-10 flex items-center justify-center rounded-xl bg-white/5 border border-white/10 hover:border-primary hover:text-white transition-all">
+              <a href={SITE.github} target="_blank" rel="noopener noreferrer" aria-label="GitHub" className="w-10 h-10 flex items-center justify-center rounded-xl bg-white/5 border border-white/10 hover:border-primary hover:text-white transition-all">
                 <Github size={20} />
               </a>
-              <a href="https://www.linkedin.com/in/sebastiangarciaguerrero/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn" className="w-10 h-10 flex items-center justify-center rounded-xl bg-white/5 border border-white/10 hover:border-primary hover:text-white transition-all">
+              <a href={SITE.linkedin} target="_blank" rel="noopener noreferrer" aria-label="LinkedIn" className="w-10 h-10 flex items-center justify-center rounded-xl bg-white/5 border border-white/10 hover:border-primary hover:text-white transition-all">
                 <Linkedin size={20} />
               </a>
             </div>

@@ -1,6 +1,6 @@
 # Portfolio — Sebastián García
 
-Sitio personal de Sebastián García, desarrollador Frontend (React / Next.js) desde Valparaíso, Chile. Presenta sobre mí, skills, educación, certificados, proyectos destacados y un formulario de contacto.
+Sitio personal de Sebastián García, Técnico Superior en Informática y desarrollador full stack (Python, FastAPI, React) con foco en agentes de IA y automatización. Valparaíso, Chile. Presenta sobre mí, skills, IA & agentes, experiencia, proyectos y un formulario de contacto.
 
 **Live:** https://sebastiangarcia.cl
 
@@ -41,9 +41,22 @@ Si no se define, usa un valor por defecto en `app/layout.js`.
 
 ```
 app/
-  layout.js            # metadata global (SEO, OpenGraph, favicon)
-  page.js              # composición de secciones + fondo decorativo
-  globals.css          # estilos base, grilla de fondo, scrollbar
-  components/          # Navbar, Hero, About, Projects, Email, Footer, ...
-public/image/          # imágenes (perfil y capturas de proyectos)
+  layout.js              # metadata global (SEO, OpenGraph, favicon)
+  page.js                # orden de las secciones + fondo decorativo
+  globals.css            # estilos base, grilla de fondo, scrollbar
+  data/                  # TODO el contenido editable vive aquí
+    site.js              #   enlaces, email, CV, navegación
+    skills.js            #   skills por área, educación, certificados
+    ai.js                #   sección IA & Agentes + métricas
+    experience.js        #   experiencia laboral
+    projects.js          #   proyectos y filtros
+  components/
+    layout/              # Navbar, NavLink, MenuOverlay, Footer
+    sections/            # Hero, About, AI, Experience, Projects, Contact
+    ui/                  # ProjectCard, ProjectTag, TabButton, SectionHeading, icons
+public/image/
+  profile/               # fotos de perfil
+  projects/              # capturas de proyectos (nombre = id del proyecto)
 ```
+
+Para agregar un proyecto: suma un objeto en `app/data/projects.js` y su captura en `public/image/projects/`. Si no hay captura, usa `image: null` e `icon` para una portada con ícono.
