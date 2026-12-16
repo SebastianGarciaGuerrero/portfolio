@@ -69,9 +69,9 @@ export const PROJECTS = [
   },
   {
     id: "cobra369",
-    title: "Cobra 3-6-9",
+    title: "CalculaCobra — Calculadora de Cobranza",
     description:
-      "Calculadora de cobranza legal que automatiza honorarios extrajudiciales bajo la tabla 3-6-9, acuerdos de pago en cuotas con interés simple y desglose de abonos, con exportación de tablas para Word.",
+      "Calculadora de cobranza legal: honorarios extrajudiciales con la tabla 3-6-9 en UF, desglose de abonos entre honorarios y capital, y acuerdos de pago que generan el pagaré con cuotas, intereses y gastos de cobranza, listo para firmar.",
     image: "/image/projects/cobra369.png",
     tag: ["Todo", "Web"],
     gitUrl: "https://github.com/SebastianGarciaGuerrero/cobra369",
@@ -82,22 +82,11 @@ export const PROJECTS = [
     id: "divicuentas",
     title: "DiviCuentas",
     description:
-      "Calculadora de gastos compartidos proporcionales al ingreso. Ideal para roomies y parejas que buscan equidad financiera.",
+      "Divide las cuentas de la casa según lo que gana cada uno: agregas personas, ingresos y cuentas del mes, y calcula al instante cuánto le toca pagar a cada uno.",
     image: "/image/projects/divicuentas.png",
     tag: ["Todo", "Web", "Mobile"],
     gitUrl: "https://github.com/SebastianGarciaGuerrero/DiviCuentas",
-    previewUrl: "https://divi-cuenta.vercel.app/",
+    previewUrl: "https://divicuentas.vercel.app/",
     techs: ["React", "JavaScript", "Tailwind"],
-  },
-  {
-    id: "amedias",
-    title: "Amedias Chat-App",
-    description:
-      "Gestión de gastos de pareja con interfaz tipo chat: registras deudas conversando y los cálculos se actualizan en tiempo real.",
-    image: "/image/projects/amedias.png",
-    tag: ["Todo", "Mobile"],
-    gitUrl: "https://github.com/SebastianGarciaGuerrero/Amedias",
-    previewUrl: "https://amedias.vercel.app/",
-    techs: ["React", "MongoDB", "Node"],
   },
 ];
